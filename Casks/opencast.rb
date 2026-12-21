@@ -1,6 +1,6 @@
 cask "opencast" do
-  version "0.2.24"
-  sha256 "5cafd6956474d1f08d6b0151d0dfadc6d4d45ec82f14cc1919bcbd21dbab2ddf"
+  version "0.2.25"
+  sha256 "53365a054e28a9430ebb7238ac6c497069b4cf87a5f2fff07f0ee49c912413f1"
 
   url "https://github.com/a1ex-var1amov/opencast/releases/download/v#{version}/OpenCast-#{version}.dmg"
   name "OpenCast"
