@@ -18,6 +18,7 @@ cask "dockbar" do
 
   caveats <<~EOS
     DockBar isn't notarized by Apple, so macOS blocks it the first time you open it.
-    To allow it, go to System Settings > Privacy & Security and click Open Anyway.
+    In that message, click Done, not Move to Trash. Then go to
+    System Settings > Privacy & Security and click Open Anyway.
   EOS
 end
